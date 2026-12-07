@@ -1,0 +1,13 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Her practice projects are their own git repos (pushed to their own GitHub repositories)
+projects/*
+!projects/README.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+node_modules/
