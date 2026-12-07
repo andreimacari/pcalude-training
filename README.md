@@ -37,8 +37,8 @@ git add -A
 git commit -m "Class notes block N"
 git push
 ```
-Her progress lives in her copy (`progress.md`). If she wants it backed up, she commits and pushes too (with access to the repo).
+Her progress lives only in her copy (`progress.md`). **This repository is public, so she should not push her `progress.md`** (it contains her personal profile). To get your updates she runs `git pull`. If git complains about her local changes, she runs `git stash`, then `git pull`, then `git stash pop`.
 
 ## Privacy
-- **Keep this repository private.** It contains the course program and homework, and later her personal profile and progress.
+- **This repository is public.** Never commit personal data or secrets to it: no filled-in `progress.md`, no keys, no passwords.
 - No passwords, API keys or tokens ever go into these files or into the chat. The tutor is instructed to refuse them and to explain where they belong (`.env.local` and the hosting provider's settings).

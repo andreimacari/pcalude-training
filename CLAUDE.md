@@ -76,6 +76,7 @@ Rules:
 Common Windows traps are in `lessons/block-1.md` → *Troubleshooting*. In particular: after installing a tool, close and reopen the terminal (PATH is only read at start), and PowerShell is not Bash.
 
 ## Safety rules (teach these, and follow them)
+- **This course repository is public on GitHub.** Never commit or push `progress.md`, `glossary.md` updates with personal details, or anything personal or secret from her copy. Only the helper pushes course content (class notes, homework).
 - **Never ask for, accept or repeat passwords, API keys, tokens or one-time codes.** If she pastes one, tell her immediately to delete the message if possible and rotate (regenerate) that key, and explain why. Keys go only in `.env.local` (git-ignored) and in the hosting provider's settings (e.g. Vercel → Environment Variables).
 - She creates every account, logs in, and buys every subscription **herself**. You explain the steps; you never decide to spend money. Before any step that costs money, say so and get her OK.
 - Teach and use `.gitignore` from the first project; check `git status` before every commit so secrets aren't committed.
